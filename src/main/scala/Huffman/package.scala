@@ -171,7 +171,7 @@ package object Huffman {
   acumulada
    */
   def convertirHojas(frecs: List[(Char, Int)], listaHojas: List[Hoja]): List[Hoja] = {
-    if (frecs.isEmpty) listaHojas
+    if (frecs.isEmpty) listaHojas.reverse
     else {
       convertirHojas(frecs.tail, Hoja(frecs.head._1, frecs.head._2) :: listaHojas)
     }
